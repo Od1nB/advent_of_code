@@ -1,0 +1,5 @@
+A is at 2,6
+B is +12,-4 from A
+P is between A and X
+Q is between P and B
+X is +6,-1 from Q
